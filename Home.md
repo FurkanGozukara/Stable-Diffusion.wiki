@@ -1,4 +1,4 @@
-# SECourses Tutorials Index By PhD Dr. Furkan Gözükara
+# SECourses YouTube Tutorials Index By PhD Dr. Furkan Gözükara
 
 65.) Free - Local - PC - Massed Compute (Cloud)
 
