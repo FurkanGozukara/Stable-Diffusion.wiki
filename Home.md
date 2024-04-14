@@ -6,6 +6,10 @@
 
 # SECourses YouTube Tutorials Index By PhD Dr. Furkan Gözükara
 
+62.) Free - Local - PC - RunPod (Cloud) - Kaggle (Cloud)
+
+[**Instantly Transfer Face By Using IP-Adapter-FaceID: Full Tutorial & GUI For Windows, RunPod & Kaggle**](https://github.com/FurkanGozukara/Stable-Diffusion/wiki/Instantly-Transfer-Face-By-Using-IP%E2%80%90Adapter%E2%80%90FaceID:-Full-Tutorial-&-GUI-For-Windows,-RunPod-&-Kaggle)
+
 63.) Free - Local - PC - RunPod (Cloud) - Kaggle (Cloud)
 
 [**Detailed Comparison of 160+ Best Stable Diffusion 1.5 Custom Models & 1 Click Script to Download All**](https://github.com/FurkanGozukara/Stable-Diffusion/wiki/Detailed-Comparison-of-160--Best-Stable-Diffusion-1.5-Custom-Models-&-1-Click-Script-to-Download-All)
