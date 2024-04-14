@@ -6,9 +6,13 @@
 
 # SECourses YouTube Tutorials Index By PhD Dr. Furkan Gözükara
 
+63.) Free - Local - PC - RunPod (Cloud) - Kaggle (Cloud)
+
+[**Detailed Comparison of 160+ Best Stable Diffusion 1.5 Custom Models & 1 Click Script to Download All**](https://github.com/FurkanGozukara/Stable-Diffusion/wiki/Detailed-Comparison-of-160--Best-Stable-Diffusion-1.5-Custom-Models-&-1-Click-Script-to-Download-All)
+
 64.) Free - Local - PC - RunPod (Cloud)
 
-[**SUPIR: New SOTA Open Source Image Upscaler & Enhancer Model Better Than Magnific & Topaz AI Tutorial**](https://youtu.be/PqREA6-bC3w)
+[**SUPIR: New SOTA Open Source Image Upscaler & Enhancer Model Better Than Magnific & Topaz AI Tutorial**](https://github.com/FurkanGozukara/Stable-Diffusion/wiki/Detailed-Comparison-of-160--Best-Stable-Diffusion-1.5-Custom-Models-&-1-Click-Script-to-Download-All)
 
 65.) Free - Local - PC - Massed Compute (Cloud)
 
