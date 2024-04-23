@@ -6,6 +6,10 @@
 
 # SECourses YouTube Tutorials Index By PhD Dr. Furkan Gözükara
 
+58.) Cloud - Kaggle (Cloud) - Free
+
+[**How To Do Stable Diffusion XL (SDXL) DreamBooth Training For Free - Utilizing Kaggle - Easy Tutorial**](https://github.com/FurkanGozukara/Stable-Diffusion/wiki/How-To-Do-Stable-Diffusion-XL-(SDXL)-DreamBooth-Training-For-Free-%E2%80%90-Utilizing-Kaggle-%E2%80%90-Easy-Tutorial)
+
 59.) Free - Local - RunPod (Cloud)
 
 [**PIXART-α : First Open Source Rival to Midjourney - Better Than Stable Diffusion SDXL - Full Tutorial**](https://github.com/FurkanGozukara/Stable-Diffusion/wiki/PIXART%E2%80%90%CE%B1-:-First-Open-Source-Rival-to-Midjourney-%E2%80%90-Better-Than-Stable-Diffusion-SDXL-%E2%80%90-Full-Tutorial)
