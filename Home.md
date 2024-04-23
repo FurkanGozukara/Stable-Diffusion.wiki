@@ -6,6 +6,10 @@
 
 # SECourses YouTube Tutorials Index By PhD Dr. Furkan Gözükara
 
+59.) Free - Local - RunPod (Cloud)
+
+[**PIXART-α : First Open Source Rival to Midjourney - Better Than Stable Diffusion SDXL - Full Tutorial**](https://github.com/FurkanGozukara/Stable-Diffusion/wiki/PIXART%E2%80%90%CE%B1-:-First-Open-Source-Rival-to-Midjourney-%E2%80%90-Better-Than-Stable-Diffusion-SDXL-%E2%80%90-Full-Tutorial)
+
 60.) Free - Local - PC
 
 [**Essential AI Tools and Libraries: A Guide to Python, Git, C++ Compile Tools, FFmpeg, CUDA, PyTorch**](https://github.com/FurkanGozukara/Stable-Diffusion/wiki/Essential-AI-Tools-and-Libraries:-A-Guide-to-Python,-Git,-C---Compile-Tools,-FFmpeg,-CUDA,-PyTorch)
