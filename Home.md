@@ -6,6 +6,10 @@
 
 # SECourses YouTube Tutorials Index By PhD Dr. Furkan Gözükara
 
+60.) Free - Local - PC
+
+[**Essential AI Tools and Libraries: A Guide to Python, Git, C++ Compile Tools, FFmpeg, CUDA, PyTorch**](https://github.com/FurkanGozukara/Stable-Diffusion/wiki/Essential-AI-Tools-and-Libraries:-A-Guide-to-Python,-Git,-C---Compile-Tools,-FFmpeg,-CUDA,-PyTorch)
+
 61.) Free - Local - PC & RunPod (Cloud)
 
 [**MagicAnimate: Temporally Consistent Human Image Animation using Diffusion Model - Full Tutorial**](https://github.com/FurkanGozukara/Stable-Diffusion/wiki/MagicAnimate:-Temporally-Consistent-Human-Image-Animation-using-Diffusion-Model-%E2%80%90-Full-Tutorial)
