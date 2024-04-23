@@ -6,6 +6,10 @@
 
 # SECourses YouTube Tutorials Index By PhD Dr. Furkan Gözükara
 
+61.) Free - Local - PC & RunPod (Cloud)
+
+[**MagicAnimate: Temporally Consistent Human Image Animation using Diffusion Model - Full Tutorial**](https://github.com/FurkanGozukara/Stable-Diffusion/wiki/MagicAnimate:-Temporally-Consistent-Human-Image-Animation-using-Diffusion-Model-%E2%80%90-Full-Tutorial)
+
 62.) Free - Local - PC - RunPod (Cloud) - Kaggle (Cloud)
 
 [**Instantly Transfer Face By Using IP-Adapter-FaceID: Full Tutorial & GUI For Windows, RunPod & Kaggle**](https://github.com/FurkanGozukara/Stable-Diffusion/wiki/Instantly-Transfer-Face-By-Using-IP%E2%80%90Adapter%E2%80%90FaceID:-Full-Tutorial-&-GUI-For-Windows,-RunPod-&-Kaggle)
