@@ -21,3 +21,11 @@
 65.) Free - Local - PC - Massed Compute (Cloud)
 
 [**Full Stable Diffusion SD & XL Fine Tuning Tutorial With OneTrainer On Windows & Cloud - Zero To Hero**](https://github.com/FurkanGozukara/Stable-Diffusion/wiki/Full-Stable-Diffusion-SD-&-XL-Fine-Tuning-Tutorial-With-OneTrainer-On-Windows-&-Cloud-%E2%80%90-Zero-To-Hero)
+
+66.) Free - Local - PC - Cloud - Extension
+
+[**Improve Stable Diffusion Prompt Following & Image Quality Significantly With Incantations Extension**](https://github.com/FurkanGozukara/Stable-Diffusion/wiki/Improve-Stable-Diffusion-Prompt-Following-&-Image-Quality-Significantly-With-Incantations-Extension)
+
+67.) Free - Local - PC
+
+[**Complete Guide to SUPIR Enhancing and Upscaling Images Like in Sci-Fi Movies on Your PC**](https://github.com/FurkanGozukara/Stable-Diffusion/wiki/Complete-Guide-to-SUPIR-Enhancing-and-Upscaling-Images-Like-in-Sci%E2%80%90Fi-Movies-on-Your-PC)
