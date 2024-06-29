@@ -45,3 +45,7 @@
 67.) Free - Local - PC
 
 [**Complete Guide to SUPIR Enhancing and Upscaling Images Like in Sci-Fi Movies on Your PC**](https://github.com/FurkanGozukara/Stable-Diffusion/wiki/Complete-Guide-to-SUPIR-Enhancing-and-Upscaling-Images-Like-in-Sci%E2%80%90Fi-Movies-on-Your-PC)
+
+68.) Free - Local - PC
+
+[**IDM-VTON: The Most Amazing Virtual Clothing Try On Application - Open Source - 1 Click Install & Use**](https://github.com/FurkanGozukara/Stable-Diffusion/wiki/IDM%E2%80%90VTON:-The-Most-Amazing-Virtual-Clothing-Try-On-Application-%E2%80%90-Open-Source-%E2%80%90-1-Click-Install-&-Use)
