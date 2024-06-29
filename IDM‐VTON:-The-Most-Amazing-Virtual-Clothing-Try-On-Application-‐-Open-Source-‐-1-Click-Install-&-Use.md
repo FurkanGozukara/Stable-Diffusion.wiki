@@ -20,23 +20,23 @@ https://www.patreon.com/posts/virtual-try-on-1-103022942
 How to install accurate Python, Git and FFmpeg on Windows Tutorial ⤵️
 https://youtu.be/-NjNy7afOQ0
 
-0:00 Introduction to the IDM-VTON (Virtual Try On Clothings)
-1:01 How to download scripts and install on your computer
-1:42 Start Windows Installation
-1:52 Requirements of VTON app, e.g. Python, Git
-2:27 How to verify installation has been completed accurately or not
-2:57 How to download Git Large (Git LFS) to clone VTON repo accurately
-3:07 How to start VTON app after installation has been completed
-3:24 How to change / set your Hugging Face models cache folder
-4:08 How to upload your input person image into the VTON app and how to use virtual try clothing on app
-4:29 How to set VTON options
-5:10 Automatic mask and crop options
-6:05 How to see generation progress
-6:52 The seed difference
-7:02 Where the generated images saved and how the seed value is saved
-7:20 How the seeding algorithm works
-7:30 How to fix if Try On button is not working
-8:08 How to make your own masking, mask editing example
-9:24 If the mask you generated didn't work as expected how to fix it
-9:43 How to modify input image for perfect masking and output
-11:33 The importance of generating multiple images
+* 0:00 Introduction to the IDM-VTON (Virtual Try On Clothings)
+* 1:01 How to download scripts and install on your computer
+* 1:42 Start Windows Installation
+* 1:52 Requirements of VTON app, e.g. Python, Git
+* 2:27 How to verify installation has been completed accurately or not
+* 2:57 How to download Git Large (Git LFS) to clone VTON repo accurately
+* 3:07 How to start VTON app after installation has been completed
+* 3:24 How to change / set your Hugging Face models cache folder
+* 4:08 How to upload your input person image into the VTON app and how to use virtual try clothing on app
+* 4:29 How to set VTON options
+* 5:10 Automatic mask and crop options
+* 6:05 How to see generation progress
+* 6:52 The seed difference
+* 7:02 Where the generated images saved and how the seed value is saved
+* 7:20 How the seeding algorithm works
+* 7:30 How to fix if Try On button is not working
+* 8:08 How to make your own masking, mask editing example
+* 9:24 If the mask you generated didn't work as expected how to fix it
+* 9:43 How to modify input image for perfect masking and output
+* 11:33 The importance of generating multiple images
