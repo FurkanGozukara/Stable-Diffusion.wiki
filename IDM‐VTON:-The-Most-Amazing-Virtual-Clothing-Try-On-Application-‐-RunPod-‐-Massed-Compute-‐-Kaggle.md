@@ -12,13 +12,13 @@
 
 In this video, I will walk through you how to install and use the amazing IDM-VTON (Virtual Try On Literally Anything) on Massed Compute, RunPod and a free Kaggle account notebook. So if you don't have a strong GPU to use IDM-VTON locally, this is the tutorial you need. We also have a local installer that works even with 8GB GPUs. This VTON is the most amazing and advanced one. It is state of the art. Moreover, Massed Compute giving us a magnificent deal. You can also follow Massed Compute installation to install and use it on your local Linux machine.
 
-* Virtual Try-on (IDM-VTON) 1 Click Installers ⤵️
+Virtual Try-on (IDM-VTON) 1 Click Installers ⤵️
 * https://www.patreon.com/posts/virtual-try-on-1-103022942
 
-* Register Massed Compute From Below Link (could be necessary to use our Special Coupon for A6000 GPU for 31 cents per hour) ⤵️
+Register Massed Compute From Below Link (could be necessary to use our Special Coupon for A6000 GPU for 31 cents per hour) ⤵️
 * https://bit.ly/Furkan-Gözükara
 
-* Full Windows Install Tutorial ⤵️ 
+Full Windows Install Tutorial ⤵️ 
 * https://youtu.be/m4pcIeAVQD0
 
 ## Tutorial Video Chapters
