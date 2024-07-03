@@ -101,3 +101,7 @@ The authors of the papers for their methods:
  
  Self-Rectifying Diffusion Sampling with Perturbed-Attention Guidance
  Donghoon Ahn and Hyoungwon Cho and Jaewon Min and Wooseok Jang and Jungwoo Kim and SeonHwa Kim and Hyun Hee Park and Kyong Hwan Jin and Seungryong Kim
+
+
+## Tutorial Video Chapters
+
