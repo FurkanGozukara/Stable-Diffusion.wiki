@@ -13,16 +13,16 @@
 Introduction to the new PixArt-α (PixArt Alpha) text to image model which is for real better than Stable Diffusion models even from SDXL. PixArt-α is close to the Midjourney level meanwhile being open source and supporting full fine tuning and DreamBooth training. In this tutorial I show how to install and use PixArt-α both locally and on a cloud service RunPod with automatic installers and step by step guidance. 
 
 The link to download resources ⤵️
-https://www.patreon.com/posts/pixart-alpha-for-93614549
+* https://www.patreon.com/posts/pixart-alpha-for-93614549
 
 Stable Diffusion GitHub repository ⤵️
-https://github.com/FurkanGozukara/Stable-Diffusion
+* https://github.com/FurkanGozukara/Stable-Diffusion
 
 SECourses Discord To Get Full Support ⤵️
-https://discord.com/servers/software-engineering-courses-secourses-772774097734074388
+* https://discord.com/servers/software-engineering-courses-secourses-772774097734074388
 
 PixArt Repo ⤵️
-https://github.com/PixArt-alpha/PixArt-alpha
+* https://github.com/PixArt-alpha/PixArt-alpha
 
 #PixArt #StableDiffusion #SDXL
 
