@@ -21,6 +21,8 @@ Register Massed Compute From Below Link (could be necessary to use our Special C
 
 Coupon Code for A6000 GPU is : SECourses
 
+## Tutorial Video Chapters
+
 * 0:00 Introduction to Zero-to-Hero Stable Diffusion (SD) Fine-Tuning with OneTrainer (OT) tutorial
 * 3:54 Intro to instructions GitHub readme
 * 4:32 How to register Massed Compute (MC) and start virtual machine (VM)
