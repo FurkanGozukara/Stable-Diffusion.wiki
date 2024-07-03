@@ -49,3 +49,7 @@
 68.) Free - Local - PC
 
 [**IDM-VTON: The Most Amazing Virtual Clothing Try On Application - Open Source - 1 Click Install & Use**](https://github.com/FurkanGozukara/Stable-Diffusion/wiki/IDM%E2%80%90VTON:-The-Most-Amazing-Virtual-Clothing-Try-On-Application-%E2%80%90-Open-Source-%E2%80%90-1-Click-Install-&-Use)
+
+69.) Free & Paid - Cloud - RunPod - Massed Compute - Kaggle
+
+[**IDM-VTON: The Most Amazing Virtual Clothing Try On Application - RunPod - Massed Compute - Kaggle**](https://github.com/FurkanGozukara/Stable-Diffusion/wiki/IDM%E2%80%90VTON:-The-Most-Amazing-Virtual-Clothing-Try-On-Application-%E2%80%90-RunPod-%E2%80%90-Massed-Compute-%E2%80%90-Kaggle)
