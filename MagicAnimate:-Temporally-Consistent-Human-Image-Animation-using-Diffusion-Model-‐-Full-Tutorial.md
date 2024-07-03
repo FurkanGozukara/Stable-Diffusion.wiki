@@ -13,16 +13,16 @@
 🌟 Welcome to this comprehensive tutorial video where I guide you through the process of installing and using Magic Animate for Temporarily Consistent Human Image Animation using a Diffusion Model, along with other exciting tools like DensePose generator and CodeFormer face restore! 🌟
 
 Tutorial Source Patreon Post - Installers ⤵️
-https://www.patreon.com/posts/94098751
+* https://www.patreon.com/posts/94098751
 
 C++ Tools, Python & FFmpeg Tutorial ⤵️
-https://youtu.be/-NjNy7afOQ0
+* https://youtu.be/-NjNy7afOQ0
 
 Stable Diffusion GitHub repository ⤵️
-https://github.com/FurkanGozukara/Stable-Diffusion
+* https://github.com/FurkanGozukara/Stable-Diffusion
 
 SECourses Discord To Get Full Support ⤵️
-https://discord.com/servers/software-engineering-courses-secourses-772774097734074388
+* https://discord.com/servers/software-engineering-courses-secourses-772774097734074388
 
 🔹 In this detailed walkthrough, I cover:
 
