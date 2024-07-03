@@ -14,15 +14,17 @@ Welcome to the Pillars of AI Application Libraries: How to Install Tutorial! �
 Whether you're a beginner or an expert, this tutorial is designed to help you overcome potential errors and mistakes that you may encounter during the installation process. 💡 So, let's get started! 🎬 Throughout the tutorial, we'll provide advanced tips and tricks to help you navigate the installation process with ease. 💪 So, what are you waiting for? 🤔 Let's dive in and start the installation process together! 🎉
 
 Tutorial GitHub Readme File ⤵️
-https://github.com/FurkanGozukara/Stable-Diffusion/blob/main/Tutorials/Install-Python-C-Plus-Plus-Tools-FFMPEG-CUDA-Install-Tutorial.md
+* https://github.com/FurkanGozukara/Stable-Diffusion/blob/main/Tutorials/Install-Python-C-Plus-Plus-Tools-FFMPEG-CUDA-Install-Tutorial.md
 
 Stable Diffusion GitHub repository ⤵️
-https://github.com/FurkanGozukara/Stable-Diffusion
+* https://github.com/FurkanGozukara/Stable-Diffusion
 
 SECourses Discord To Get Full Support ⤵️
-https://discord.com/servers/software-engineering-courses-secourses-772774097734074388
+* https://discord.com/servers/software-engineering-courses-secourses-772774097734074388
 
 #Python #StableDiffusion #AI #Torch #PyTorch #VENV 
+
+## Tutorial Video Chapters
 
 * 0:00 Introduction of what you will learn in Essential AI Tools and Libraries A Guide
 * 4:04 What is command line interface (cmd) and how to open it
