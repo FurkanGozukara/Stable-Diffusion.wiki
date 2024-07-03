@@ -185,6 +185,8 @@ The tested and compared models full list:
 * YesMix
 * YoZoRa_V1_origin
 
+## Tutorial Video Chapters
+
 * 0:00 Introduction to the very best Stable Diffusion 1.5 custom models hosted on CivitAI
 * 3:36 How to 1 click download all of the 161+ SD 1.5 based models on to your computer
 * 3:48 How to change the default download location for the models
