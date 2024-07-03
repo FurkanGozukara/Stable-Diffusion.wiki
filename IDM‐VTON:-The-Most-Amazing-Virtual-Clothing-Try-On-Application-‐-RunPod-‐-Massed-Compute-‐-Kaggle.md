@@ -21,7 +21,7 @@ In this video, I will walk through you how to install and use the amazing IDM-VT
 * Full Windows Install Tutorial ⤵️ 
 * https://youtu.be/m4pcIeAVQD0
 
-### Chapters
+## Tutorial Video Chapters
 
 * 0:00 Introduction to the IDM-VTON (Virtual Try On Anything)
 * 2:12 How to download 1 click installer scripts
