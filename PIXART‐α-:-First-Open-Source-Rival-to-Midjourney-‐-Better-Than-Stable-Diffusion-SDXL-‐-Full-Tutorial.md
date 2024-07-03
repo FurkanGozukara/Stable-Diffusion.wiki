@@ -26,6 +26,8 @@ https://github.com/PixArt-alpha/PixArt-alpha
 
 #PixArt #StableDiffusion #SDXL
 
+## Tutorial Video Chapters
+
 * 0:00 Introduction to PixArt-α: Fast Training of Diffusion Transformer for Photorealistic Text-to-Image Synthesis and the tutorial content
 * 2:38 What are the requirements to follow this tutorial and install PixArt Alpha
 * 3:05 How to install PixArt Alpha on your machine and start using it
