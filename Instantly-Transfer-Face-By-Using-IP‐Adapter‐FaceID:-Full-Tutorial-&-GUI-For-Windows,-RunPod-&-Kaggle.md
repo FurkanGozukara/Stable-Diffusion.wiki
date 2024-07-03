@@ -34,6 +34,8 @@ SECourses Discord To Get Full Support ⤵️
 Official Repo ⤵️
 * https://huggingface.co/h94/IP-Adapter-FaceID
 
+## Tutorial Video Chapters
+
 * 0:00 Introduction to IP-Adapter-FaceID full tutorial
 * 2:19 Requirements to use IP-Adapter-FaceID gradio Web APP
 * 2:45 Where the Hugging Face models are downloaded by default on Windows
