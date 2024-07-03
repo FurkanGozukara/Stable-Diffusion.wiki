@@ -16,11 +16,13 @@ With VTON you can try any clothing on any person with 1 click virtually. So this
 
 #vton #stablediffusion #virtualphotography 
 
-Scripts / Installers Download Link ⤵️
-https://www.patreon.com/posts/virtual-try-on-1-103022942
+* Scripts / Installers Download Link ⤵️
+* https://www.patreon.com/posts/virtual-try-on-1-103022942
 
-How to install accurate Python, Git and FFmpeg on Windows Tutorial ⤵️
-https://youtu.be/-NjNy7afOQ0
+* How to install accurate Python, Git and FFmpeg on Windows Tutorial ⤵️
+* https://youtu.be/-NjNy7afOQ0
+
+## Tutorial Video Chapters
 
 * 0:00 Introduction to the IDM-VTON (Virtual Try On Clothings)
 * 1:01 How to download scripts and install on your computer
