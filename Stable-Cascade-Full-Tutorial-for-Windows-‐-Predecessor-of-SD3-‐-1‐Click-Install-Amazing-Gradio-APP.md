@@ -25,7 +25,7 @@
 
 👉 Click PLAY to transform your artistic process and discover how Stable Cascade can revolutionize your digital creations today! Watch now and don't forget to like, subscribe, and turn on notifications for more cutting-edge AI tutorials! 🎥✨
 
-### Video Chapters
+## Tutorial Video Chapters
 
 * 0:00 Introduction to the Stability AI's Stable Cascade text to image model tutorial
 * 1:19 The features that our self developed Stable Cascade has
