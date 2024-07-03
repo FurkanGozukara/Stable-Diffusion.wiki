@@ -58,6 +58,8 @@ Follow me on LinkedIn for updates on new tutorials and projects.
 
 #MagicAnimate #DensePose #CodeFormer #AIAnimation #VideoEditing #Tutorial #TechGuide #RunPod #Python #DaVinciResolve #FFmpeg #GradioApp #TechTutorial #Linux
 
+## Tutorial Video Chapters
+
 * 0:00 Introduction to Magic Animate, DensePose Maker and CodeFormer full tutorial
 * 3:18 How to 1-click install Magic Animate on Windows
 * 4:31 How to check and verify your installed Python and FFmpeg
