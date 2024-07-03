@@ -6,7 +6,7 @@
 
 ## Tutorial Link : https://youtu.be/q0cYhalUUsc
 
-### [**Stable Cascade Full Tutorial for Windows - Predecessor of SD3 - 1-Click Install Amazing Gradio APP**](https://youtu.be/q0cYhalUUsc)
+[**Stable Cascade Full Tutorial for Windows - Predecessor of SD3 - 1-Click Install Amazing Gradio APP**](https://youtu.be/q0cYhalUUsc)
 
 [![image](https://cdn-uploads.huggingface.co/production/uploads/6345bd89fe134dfd7a0dba40/8vsUxi7EudpiTBTIyFVsc.png)](https://youtu.be/q0cYhalUUsc)
 
