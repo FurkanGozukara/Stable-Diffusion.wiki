@@ -15,10 +15,12 @@
 #Kaggle #StableDiffusion #SDXL
 
 Notebook ⤵️
-https://www.patreon.com/posts/kohya-sdxl-lora-88397937
+* https://www.patreon.com/posts/kohya-sdxl-lora-88397937
 
 Tutorial GitHub Readme File ⤵️
-https://github.com/FurkanGozukara/Stable-Diffusion/blob/main/Tutorials/Full-Stable-Diffusion-XL-SDXL-DreamBooth-Training-Tutorial-On-Kaggle.md
+* https://github.com/FurkanGozukara/Stable-Diffusion/blob/main/Tutorials/Full-Stable-Diffusion-XL-SDXL-DreamBooth-Training-Tutorial-On-Kaggle.md
+
+## Tutorial Video Chapters
 
 * 0:00 Introduction To The Kaggle Free SDXL DreamBooth Training Tutorial
 * 2:01 How to register Kaggle account and login 
