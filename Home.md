@@ -57,3 +57,7 @@
 70.) Free - Local - PC
 
 [**Stable Cascade Full Tutorial for Windows - Predecessor of SD3 - 1-Click Install Amazing Gradio APP**](https://github.com/FurkanGozukara/Stable-Diffusion/wiki/Stable-Cascade-Full-Tutorial-for-Windows-%E2%80%90-Predecessor-of-SD3-%E2%80%90-1%E2%80%90Click-Install-Amazing-Gradio-APP)
+
+71.) Free & Paid - Cloud - RunPod - Massed Compute - Kaggle
+
+[**Stable Cascade Full Tutorial for Cloud - Predecessor of SD3 - Massed Compute, RunPod & Kaggle**](https://github.com/FurkanGozukara/Stable-Diffusion/wiki/Stable-Cascade-Full-Tutorial-for-Cloud-%E2%80%90-Predecessor-of-SD3-%E2%80%90-Massed-Compute,-RunPod-&-Kaggle)
