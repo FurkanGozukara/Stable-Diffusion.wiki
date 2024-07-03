@@ -12,13 +12,13 @@
 
 🚀 Unleash Your Creativity with the NEW Stable Cascade AI! 🌟 Dive into the world of AI art like never before! Whether you're a seasoned pro or just starting out, our latest video unveils the revolutionary Stable Cascade model from Stability AI, optimized for both powerhouse and low-spec GPUs. 🎨
 
-* Scripts / Installers For Stable Cascade Download Link ⤵️
+Scripts / Installers For Stable Cascade Download Link ⤵️
 * https://www.patreon.com/posts/stable-cascade-1-98410661
 
-* How to install accurate Python, Git and FFmpeg on Windows Tutorial ⤵️
+How to install accurate Python, Git and FFmpeg on Windows Tutorial ⤵️
 * https://youtu.be/-NjNy7afOQ0
 
-* How To Set Change Your Default Hugging Face Cache Folder Where Auto Downloaded  Models Are Saved ⤵️
+How To Set Change Your Default Hugging Face Cache Folder Where Auto Downloaded  Models Are Saved ⤵️
 * https://youtu.be/rjXsJ24kQQg
 
 🖥️ Learn how to effortlessly install and unleash the full potential of this game-changing tool on your Windows system using our custom Gradio application. From multi-line prompting and 275 unique styles to batch processing and intricate guidance scales, we cover it all! 🌐 No GPU? No problem! Explore cloud-based options for seamless creativity anywhere.
