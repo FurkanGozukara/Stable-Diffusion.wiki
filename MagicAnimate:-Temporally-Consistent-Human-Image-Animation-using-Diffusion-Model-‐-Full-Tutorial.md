@@ -30,30 +30,45 @@ The one-click installation process for Magic Animate, ensuring you can easily ru
 Steps to generate DensePose videos from any footage, turning standard videos into DensePose format with ease.
 Utilization of DaVinci Resolve for video cropping, zooming, and exporting, preparing your footage for transformation into DensePose format.
 Introduction to the Gradio application for CodeFormer face restoration, capable of video upscaling and face improvement.
+
 🔸 Key Highlights:
 
 Detailed instructions for installing necessary tools like Python, Visual C++ tools, and FFmpeg, complete with a link to a helpful installation tutorial video.
+
 Advice on handling Magic Animate's folder structure and file extraction for optimal performance.
+
 Step-by-step guide on installing and using various features within Magic Animate, including the creation of DensePose videos and the use of CodeFormer for face restoration and video upscaling.
+
 Demonstrations of the application's capabilities, including the process of generating DensePose videos and the notable improvements in video quality and face restoration.
+
 🔹 Special Features:
 
 Tips for Linux users and those without strong GPUs on using RunPod for the installation and use of Magic Animate, CodeFormer, and DensePose Video Maker.
+
 Insights into the best Python and FFmpeg versions for a seamless experience.
+
 Troubleshooting tips, including how to check for errors during installation and ensuring compatibility with other AI applications.
+
 🔸 Additional Resources:
 
 Access to all instructions, scripts, and necessary files through a dedicated Patreon post.
+
 Direct download links for the latest Magic Animate version and other essential software.
+
 Invitation to join our Discord channel for support and community interaction.
+
 💡 Pro Tips:
 
 Pay attention to the detailed instructions for installing each tool and application to ensure a smooth experience.
+
 Explore the video chapters to jump directly to specific sections of interest, especially if you're focused on particular aspects like RunPod installation or CodeFormer use.
+
 🙏 Support & Community:
 
 If you find this tutorial helpful, consider supporting my work on Patreon and joining our growing community.
+
 Follow me on LinkedIn for updates on new tutorials and projects.
+
 🎥 Don't forget to like, subscribe, and share this video if it helped you! Stay tuned for more amazing tutorials and tips.
 
 #MagicAnimate #DensePose #CodeFormer #AIAnimation #VideoEditing #Tutorial #TechGuide #RunPod #Python #DaVinciResolve #FFmpeg #GradioApp #TechTutorial #Linux
