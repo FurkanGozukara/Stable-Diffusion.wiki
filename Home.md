@@ -61,3 +61,8 @@
 71.) Free & Paid - Cloud - RunPod - Massed Compute - Kaggle
 
 [**Stable Cascade Full Tutorial for Cloud - Predecessor of SD3 - Massed Compute, RunPod & Kaggle**](https://github.com/FurkanGozukara/Stable-Diffusion/wiki/Stable-Cascade-Full-Tutorial-for-Cloud-%E2%80%90-Predecessor-of-SD3-%E2%80%90-Massed-Compute,-RunPod-&-Kaggle)
+
+
+72.) Free All Platforms
+
+[**How to Download (wget) Models from CivitAI & Hugging Face (HF) & upload into HF including privates**](https://github.com/FurkanGozukara/Stable-Diffusion/wiki/How-to-Download-(wget)-Models-from-CivitAI-&-Hugging-Face-(HF)-&-upload-into-HF-including-privates)
