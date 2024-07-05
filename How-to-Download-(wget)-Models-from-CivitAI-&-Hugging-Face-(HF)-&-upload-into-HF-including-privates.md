@@ -16,7 +16,7 @@ If you are having trouble to download models onto your cloud platforms such as R
 The logic explained in this video works for every kind of files that you can download via a URL onto any cloud platform that supports wget command.
 
 Hugging Face Download / Upload Notebook File (fully shown in the video) ⤵
-https://www.patreon.com/posts/hugging-face-and-104672510
+* https://www.patreon.com/posts/hugging-face-and-104672510
 
 ## Tutorial Video Chapters
 
