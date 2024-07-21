@@ -70,3 +70,7 @@
 80.) Free
 
 [**Animate Static Photos into Talking Videos and Videos to Videos with LivePortrait AI Compose Perfect Expressions Fast**](https://github.com/FurkanGozukara/Stable-Diffusion/wiki/Animate-Static-Photos-into-Talking-Videos-and-Videos-to-Videos-with-LivePortrait-AI-Compose-Perfect-Expressions-Fast)
+
+81.) Free & Paid - Cloud - RunPod - Massed Compute - Kaggle
+
+### [**LivePortrait: No‐GPU Cloud Tutorial ‐ RunPod, MassedCompute & Free Kaggle Account ‐ Animate Images and Video to Video**](https://github.com/FurkanGozukara/Stable-Diffusion/wiki/LivePortrait:-No%E2%80%90GPU-Cloud-Tutorial-%E2%80%90-RunPod,-MassedCompute-&-Free-Kaggle-Account-%E2%80%90-Animate-Images-and-Video-to-Video)
