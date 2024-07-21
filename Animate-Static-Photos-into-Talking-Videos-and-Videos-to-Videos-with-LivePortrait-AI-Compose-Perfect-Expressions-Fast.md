@@ -17,25 +17,25 @@ A new tutorial is anticipated to showcase the latest features in V3, including V
 The V3 update introduces video-to-video capabilities. For those seeking a one-click installation of the open-source LivePortrait zero-shot image-to-animation application on Windows for local use, this tutorial is essential. It introduces the cutting-edge LivePortrait, an open-source image-to-animation generator. Simply provide a static image and a driving video to create an impressive animation within seconds. LivePortrait boasts exceptional speed and accurately preserves facial expressions from the input video. The results are truly astonishing.
 
 🔗 Windows Local Installation Tutorial ️⤵️
-▶️ https://youtu.be/FPtpNrmuwXk
+* ▶️ https://youtu.be/FPtpNrmuwXk
 
 🔗 LivePortrait Installers Scripts ⤵️
-▶️ https://www.patreon.com/posts/107609670
+* ▶️ https://www.patreon.com/posts/107609670
 
 🔗 Requirements Step by Step Tutorial ⤵️
-▶️ https://youtu.be/-NjNy7afOQ0
+* ▶️ https://youtu.be/-NjNy7afOQ0
 
 🔗 Cloud Massed Compute, RunPod & Kaggle Tutorial (Mac users can follow this tutorial) ⤵️
-▶️ https://youtu.be/wG7oPp01COg
+* ▶️ https://youtu.be/wG7oPp01COg
 
 🔗 Official LivePortrait GitHub Repository ⤵️
-▶️ https://github.com/KwaiVGI/LivePortrait
+* ▶️ https://github.com/KwaiVGI/LivePortrait
 
 🔗 SECourses Discord Channel to Get Full Support ⤵️
-▶️ https://discord.com/servers/software-engineering-courses-secourses-772774097734074388
+* ▶️ https://discord.com/servers/software-engineering-courses-secourses-772774097734074388
 
 🔗 Paper of LivePortrait: Efficient Portrait Animation with Stitching and Retargeting Control ⤵️
-▶️ https://arxiv.org/pdf/2407.03168
+* ▶️ https://arxiv.org/pdf/2407.03168
 
 ## Tutorial Video Chapters
 
