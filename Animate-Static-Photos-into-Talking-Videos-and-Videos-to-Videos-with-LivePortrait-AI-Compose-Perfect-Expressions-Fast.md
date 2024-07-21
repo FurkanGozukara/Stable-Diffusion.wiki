@@ -39,24 +39,24 @@ The V3 update introduces video-to-video capabilities. For those seeking a one-cl
 
 ## Tutorial Video Chapters
 
-0:00 Introduction to the state-of-the-art open-source image-to-animation application LivePortrait
-2:20 Downloading and installing the LivePortrait Gradio application on your computer
-3:27 Requirements for the LivePortrait application and installation process
-4:07 Verifying correct installation of requirements
-5:02 Confirming successful installation and saving installation logs
-5:37 Launching the LivePortrait application post-installation
-5:57 Additional materials provided, including portrait images, driving videos, and rendered videos
-7:28 Using the LivePortrait application
-8:06 VRAM usage when generating a 73-second animation video
-8:33 Animating the first image
-8:50 Monitoring the animation process status
-10:10 Completion of the first animation video
-10:24 Resolution of the rendered animation videos
-10:45 Original output resolution of LivePortrait
-11:27 Improvements and new features added to the official demo app
-11:51 Default save location for generated animated videos
-12:35 Effect of the Relative Motion option
-13:41 Effect of the Do Crop option
-14:17 Effect of the Paste Back option
-15:01 Effect of the Target Eyelid Open Ratio option
-17:02 Joining the SECourses Discord channel
+* 0:00 Introduction to the state-of-the-art open-source image-to-animation application LivePortrait
+* 2:20 Downloading and installing the LivePortrait Gradio application on your computer
+* 3:27 Requirements for the LivePortrait application and installation process
+* 4:07 Verifying correct installation of requirements
+* 5:02 Confirming successful installation and saving installation logs
+* 5:37 Launching the LivePortrait application post-installation
+* 5:57 Additional materials provided, including portrait images, driving videos, and rendered videos
+* 7:28 Using the LivePortrait application
+* 8:06 VRAM usage when generating a 73-second animation video
+* 8:33 Animating the first image
+* 8:50 Monitoring the animation process status
+* 10:10 Completion of the first animation video
+* 10:24 Resolution of the rendered animation videos
+* 10:45 Original output resolution of LivePortrait
+* 11:27 Improvements and new features added to the official demo app
+* 11:51 Default save location for generated animated videos
+* 12:35 Effect of the Relative Motion option
+* 13:41 Effect of the Do Crop option
+* 14:17 Effect of the Paste Back option
+* 15:01 Effect of the Target Eyelid Open Ratio option
+* 17:02 Joining the SECourses Discord channel
