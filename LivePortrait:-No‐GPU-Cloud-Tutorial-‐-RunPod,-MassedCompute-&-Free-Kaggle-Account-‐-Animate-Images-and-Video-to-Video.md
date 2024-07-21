@@ -18,28 +18,30 @@ The V3 update now includes video-to-video functionality. For those interested in
 * ▶️ https://youtu.be/wG7oPp01COg
 
 🔗 LivePortrait Installers Scripts ⤵️
-▶️ https://www.patreon.com/posts/107609670
+* ▶️ https://www.patreon.com/posts/107609670
 
 🔗 Windows Tutorial - Watch To Learn How To Use ⤵️
-▶️ https://youtu.be/FPtpNrmuwXk
+* ▶️ https://youtu.be/FPtpNrmuwXk
 
 🔗 Official LivePortrait GitHub Repository ⤵️
-▶️ https://github.com/KwaiVGI/LivePortrait
+* ▶️ https://github.com/KwaiVGI/LivePortrait
 
 🔗 SECourses Discord Channel to Get Full Support ⤵️
-▶️ https://discord.com/servers/software-engineering-courses-secourses-772774097734074388
+* ▶️ https://discord.com/servers/software-engineering-courses-secourses-772774097734074388
 
 🔗 Paper of LivePortrait: Efficient Portrait Animation with Stitching and Retargeting Control ⤵️
-▶️ https://arxiv.org/pdf/2407.03168
+* ▶️ https://arxiv.org/pdf/2407.03168
 
 🔗 Upload / download big files / models on cloud via Hugging Face tutorial ⤵️
-▶️ https://youtu.be/X5WVZ0NMaTg
+* ▶️ https://youtu.be/X5WVZ0NMaTg
 
 🔗 How to use permanent storage system of RunPod (storage network volume) ⤵️
-▶️ https://youtu.be/8Qf4x3-DFf4
+* ▶️ https://youtu.be/8Qf4x3-DFf4
 
 🔗 Massive RunPod tutorial (shows runpodctl) ⤵️
-▶️ https://youtu.be/QN1vdGhjcRc
+* ▶️ https://youtu.be/QN1vdGhjcRc
+
+## Tutorial Video Chapters
 
 * 0:00 Introduction to the state-of-the-art open-source image-to-animation application LivePortrait cloud tutorial
 * 2:26 Installing and using LivePortrait on MassedCompute with a special discount coupon code
