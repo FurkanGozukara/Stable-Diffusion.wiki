@@ -73,4 +73,4 @@
 
 81.) Free & Paid - Cloud - RunPod - Massed Compute - Kaggle
 
-### [**LivePortrait: No‐GPU Cloud Tutorial ‐ RunPod, MassedCompute & Free Kaggle Account ‐ Animate Images and Video to Video**](https://github.com/FurkanGozukara/Stable-Diffusion/wiki/LivePortrait:-No%E2%80%90GPU-Cloud-Tutorial-%E2%80%90-RunPod,-MassedCompute-&-Free-Kaggle-Account-%E2%80%90-Animate-Images-and-Video-to-Video)
+[**LivePortrait: No‐GPU Cloud Tutorial ‐ RunPod, MassedCompute & Free Kaggle Account ‐ Animate Images and Video to Video**](https://github.com/FurkanGozukara/Stable-Diffusion/wiki/LivePortrait:-No%E2%80%90GPU-Cloud-Tutorial-%E2%80%90-RunPod,-MassedCompute-&-Free-Kaggle-Account-%E2%80%90-Animate-Images-and-Video-to-Video)
