@@ -66,3 +66,7 @@
 72.) Free All Platforms
 
 [**How to Download (wget) Models from CivitAI & Hugging Face (HF) & upload into HF including privates**](https://github.com/FurkanGozukara/Stable-Diffusion/wiki/How-to-Download-(wget)-Models-from-CivitAI-&-Hugging-Face-(HF)-&-upload-into-HF-including-privates)
+
+80.) Free
+
+[**Animate Static Photos into Talking Videos and Videos to Videos with LivePortrait AI Compose Perfect Expressions Fast**](https://github.com/FurkanGozukara/Stable-Diffusion/wiki/Animate-Static-Photos-into-Talking-Videos-and-Videos-to-Videos-with-LivePortrait-AI-Compose-Perfect-Expressions-Fast)
