@@ -15,7 +15,7 @@ The V3 update now includes video-to-video functionality. For those interested in
 
 
 🔗 Cloud (no-GPU) Installations Tutorial for Massed Compute, RunPod and free Kaggle Account ️⤵️
-▶️ https://youtu.be/wG7oPp01COg
+* ▶️ https://youtu.be/wG7oPp01COg
 
 🔗 LivePortrait Installers Scripts ⤵️
 ▶️ https://www.patreon.com/posts/107609670
