@@ -10,6 +10,3 @@ Hello everyone. I am Dr. Furkan Gözükara. I am a PhD Computer Engineer working
 SECourses is a dedicated YouTube channel for the following topics : Tech, AI, News, Science, Robotics, Singularity, ComfyUI, SwarmUI, ML, Artificial Intelligence, Humanoid Robots, Wan 2.2, FLUX, Krea, Qwen Image, VLMs, Stable Diffusion, SDXL, SeedVR2, TOPAZ, SUPIR, ChatGPT, Gemini, LLMs, Claude, Coding, Agents, Agentic, Animation, Deep Fakes, Fooocus, ControlNet, RunPod, Massed Compute, Windows, Hardware, Inpainting, Cloud, Kaggle, Colab, Automatic1111, SD Web UI, TensorRT, DreamBooth, LoRA, Training, Fine Tuning, Kohya, OneTrainer, Upscale, 3D, Musubi Tuner, Tutorials, Qwen Image Edit, Image Upscaling, Video Upscaling, TTS, Voice Training, Text-to-Speech, Text-to-Music, Image2Image, Text2Video, Video2Video, Style Transfer, Style Training, FLUX Kontext, Face Swap, Lip Sync, Text-to-3D, Avatar Generation, 3D Generation, AGI, Prompt Engineering, Engineering, Gradio, CUDA, GGUF, Quantization, GPT-5, Whisper and more
 
 ## SECourses YouTube Tutorials Index By PhD Dr. Furkan Gözükara
-
-| | |
-| :---: | :---: |
