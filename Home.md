@@ -97,7 +97,7 @@ SECourses is a dedicated YouTube channel for the following topics : Tech, AI, Ne
 
 | | |
 | :---: | :---: |
-| **29. [How to Install Kohya FLUX on Massed Compute short Tutorial](https://github.com/FurkanGozukara/Stable-Diffusion/wiki/How-to-Install-Kohya-FLUX-on-Massed-Compute-short-Tutorial)**<br>[![image](https://i.ytimg.com/vi/Ym9rdfy2VZ0/hqdefault.jpg?sqp=-oaymwEcCNACELwBSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLD1sqNubmD-vQbeXI4wVZNv_KVDWQ)](https://youtu.be/Ym9rdfy2VZ0) | **30. [Forget ComfyUI's Complexity: This Tool Changes Everything](https://github.com/FurkanGozukara/Stable-Diffusion/wiki/The-Secret-to-FREE-Local-AI-Image-Generation-is-Finally-Here)**<br>[![image](https://i.ytimg.com/vi/c3gEoAyL2IE/hqdefault.jpg)](https://youtu.be/c3gEoAyL2IE) |
+| **29. [How to Install Kohya FLUX on Massed Compute short Tutorial](https://github.com/FurkanGozukara/Stable-Diffusion/wiki/How-to-Install-Kohya-FLUX-on-Massed-Compute-short-Tutorial)**<br>[![image](https://i.ytimg.com/vi/Ym9rdfy2VZ0/hqdefault.jpg?sqp=-oaymwEcCNACELwBSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLD1sqNubmD-vQbeXI4wVZNv_KVDWQ)](https://youtu.be/Ym9rdfy2VZ0) | **30. [Forget ComfyUI's Complexity: This Tool Changes Everything](https://github.com/FurkanGozukara/Stable-Diffusion/wiki/The-Secret-to-FREE-Local-AI-Image-Generation-is-Finally-Here)**<br>[![image](https://i.ytimg.com/vi/c3gEoAyL2IE/hqdefault.jpg?sqp=-oaymwEcCNACELwBSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLD1sqNubmD-vQbeXI4wVZNv_KVDWQ)](https://youtu.be/c3gEoAyL2IE) |
 
 ---
 
