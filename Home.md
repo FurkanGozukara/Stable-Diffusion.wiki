@@ -11,3 +11,5 @@ SECourses is a dedicated YouTube channel for the following topics : Tech, AI, Ne
 
 ## SECourses YouTube Tutorials Index By PhD Dr. Furkan Gözükara
 
+| | |
+| :---: | :---: |
