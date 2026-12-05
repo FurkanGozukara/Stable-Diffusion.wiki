@@ -160,13 +160,13 @@ SECourses is a dedicated YouTube channel for the following topics : Tech, AI, Ne
 
 | | |
 | :---: | :---: |
-| **51. [MiniMax H3 Image Is Here: 16 MP Images and Edits in 6 Steps, Running Locally in ComfyUI](https://github.com/FurkanGozukara/Stable-Diffusion/wiki/1-MP-vs-16-MP-See-Every-Whisker-With-MiniMax-H3-Image-in-ComfyUI-Text-to-Image-in-6-Steps)**<br>[![image](https://i.ytimg.com/vi/xCtDQOn2zWQ/maxresdefault.jpg)](https://youtu.be/xCtDQOn2zWQ) | **52. [#Yazılım​​ #Mühendisliği​​ - Ders 7: Tasarım ve Uygulama, Tasarım Desenleri, Açık Kaynak Geliştirme](https://github.com/FurkanGozukara/Stable-Diffusion/wiki/Yazılım-Mühendisliği-Ders-7-Tasarım-ve-Uygulama-Tasarım-Desenleri-Açık-Kaynak-Geliştirme)**<br>[![image](https://i.ytimg.com/vi/qJ8kZfOId0o/maxresdefault.jpg)](https://youtu.be/qJ8kZfOId0o) |
+| **51. [MiniMax H3 Image Is Here: 16 MP Images and Edits in 6 Steps, Running Locally in ComfyUI](https://github.com/FurkanGozukara/Stable-Diffusion/wiki/1-MP-vs-16-MP-See-Every-Whisker-With-MiniMax-H3-Image-in-ComfyUI-Text-to-Image-in-6-Steps)**<br>[![image](https://i.ytimg.com/vi/xCtDQOn2zWQ/maxresdefault.jpg)](https://youtu.be/xCtDQOn2zWQ) | **52. [#Yazılım​​ #Mühendisliği​​ - Ders 7: Tasarım ve Uygulama, Tasarım Desenleri, Açık Kaynak Geliştirme](https://github.com/FurkanGozukara/Stable-Diffusion/wiki/Yazılım-Mühendisliği-Ders-7-Tasarım-ve-Uygulama-Tasarım-Desenleri-Açık-Kaynak-Geliştirme)**<br>[![image](https://i.ytimg.com/vi_webp/qJ8kZfOId0o/maxresdefault.webp)](https://youtu.be/qJ8kZfOId0o) |
 
 ---
 
 | | |
 | :---: | :---: |
-| **53. [C# Programming (Intermediate) - Lecture 8: DataGrid Binding to Entity Framework for Automatic Saving](https://github.com/FurkanGozukara/Stable-Diffusion/wiki/C-Programming-Intermediate-Lecture-8-DataGrid-Binding-to-Entity-Framework-for-Automatic-Saving)**<br>[![image](https://i.ytimg.com/vi/iEHyzpUSP_E/maxresdefault.jpg)](https://youtu.be/iEHyzpUSP_E) | **54. [ASP.NET Core 5 - MVC - Bootstrap - Responsive Web Programming, Lecture 8: Model Validations](https://github.com/FurkanGozukara/Stable-Diffusion/wiki/ASPNET-Core-5-MVC-Bootstrap-Responsive-Web-Programming-Lecture-8-Model-Validations)**<br>[![image](https://i.ytimg.com/vi_webp/StZ9bViQIuo/maxresdefault.webp)](https://youtu.be/StZ9bViQIuo) |
+| **53. [C# Programming (Intermediate) - Lecture 8: DataGrid Binding to Entity Framework for Automatic Saving](https://github.com/FurkanGozukara/Stable-Diffusion/wiki/C-Programming-Intermediate-Lecture-8-DataGrid-Binding-to-Entity-Framework-for-Automatic-Saving)**<br>[![image](https://i.ytimg.com/vi_webp/iEHyzpUSP_E/maxresdefault.webp)](https://youtu.be/iEHyzpUSP_E) | **54. [ASP.NET Core 5 - MVC - Bootstrap - Responsive Web Programming, Lecture 8: Model Validations](https://github.com/FurkanGozukara/Stable-Diffusion/wiki/ASPNET-Core-5-MVC-Bootstrap-Responsive-Web-Programming-Lecture-8-Model-Validations)**<br>[![image](https://i.ytimg.com/vi_webp/StZ9bViQIuo/maxresdefault.webp)](https://youtu.be/StZ9bViQIuo) |
 
 ---
 
